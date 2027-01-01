@@ -1,0 +1,8 @@
+​{
+"appId": "com.dkfinance.app",
+"appName": "DK Finance",
+"webDir": "www",
+"server": {
+"androidScheme": "https"
+}
+}
